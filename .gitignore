@@ -1,0 +1,6 @@
+/tp*/js/lib/bootstrap*.js
+!/tp*/js/lib/bootsrap.js
+!/tp*/js/lib/bootsrap.js.map
+/tp*/css/bootstrap*.css
+!/tp*/css/bootsrap.css
+!/tp*/css/bootsrap.css.map
